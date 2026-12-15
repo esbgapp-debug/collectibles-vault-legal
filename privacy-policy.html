@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Collectibles Vault stores collection data and handles optional online services, support and privacy requests.">
+  <title>Collectibles Vault Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 1rem/1.65 system-ui, sans-serif; }
+    main { max-width: 70ch; margin: 0 auto; padding: clamp(1rem, 5vw, 3rem); overflow-wrap: anywhere; }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(1.75rem, 5vw, 2.5rem); }
+    h2 { font-size: 1.3rem; margin-block: 1.6em .45em; }
+    a { text-underline-offset: .15em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Collectibles Vault Privacy Policy</h1>
+    <p>Effective date: December 15,2026</p>
+    <p>Collectibles Vault is developed and operated by an independent developer publishing under the ESBG Apps name.</p>
+    <h2>Information stored on your device</h2>
+    <p>Collectibles Vault stores your inventory, product details, notes, barcodes, certifications, quantities, purchases, sales, valuations and photos in app-private Android storage. You may enter product information, take a photo through your device&#39;s camera app, or select an existing photo through Android&#39;s photo picker. The app stores the photo you use in your vault. Android app-storage protections apply. Collectibles Vault does not separately encrypt its inventory database.</p>
+    <p>Collectibles Vault operates without a centralized inventory database or a Collectibles Vault account. In ordinary app use, ESBG Apps does not receive or keep copies of your collection records, transaction history, saved photos or API credentials. If you write to us, we receive the information you choose to include in your correspondence. Google Play services, enabled lookup providers, image hosts and other independent services receive information as described below.</p>
+    <h2>Scanning</h2>
+    <p>Google Code Scanner uses Google Play services to scan product barcodes and slab QR codes. Play services can download the scanner module. Scanning processes camera images on the device and passes the scan result to Collectibles Vault. Google describes collecting device and app information, applicable identifiers, and performance and technical diagnostics for usage analytics and troubleshooting. With auto-zoom, Google also documents collection of a scan-session identifier, changes in zoom, and predicted barcode bounds. The scan result can be matched against your vault on the device. You can enter a barcode or product manually. <a href="https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner">Google Code Scanner</a> · <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit data disclosure</a> · <a href="https://policies.google.com/privacy">Google privacy policy</a></p>
+    <h2>Optional external lookup</h2>
+    <p>If you enable Barcode Report and use an eligible online lookup, it receives the product barcode. The app checks for local matches first. When you use PokéWallet for a sealed Pokémon catalog or price search, it receives your search text. When you use API TCG to find a sealed product or request a market estimate, API TCG receives the submitted product name, the selected game, and the sealed-product filter. A connection test sends a request with your key to the selected provider. For API TCG, it checks the list of supported games and does not send a product search. Requests use HTTPS and send your personal key to the provider it belongs to, along with ordinary network information such as your IP address. The app does not send your collection transaction history, costs, photos or notes as part of a search. Text you choose to enter in a search can be seen by the recipient.</p>
+    <p>Each provider operates its own service and controls its own processing. Barcode Report describes query and usage logs and retains personal information according to its policy. PokéWallet&#39;s published policy lists 90 days for API usage logs. We have not verified a public API TCG privacy policy or its logging, retention or deletion practices. Refer to each provider for current details and requests about its copies of your information. <a href="https://barcodereport.com/pages/privacy.html">Barcode Report privacy policy</a> · <a href="https://pokewallet.io/privacy-policy">PokéWallet privacy policy</a> · <a href="https://www.apitcg.com/">API TCG</a></p>
+    <p>The app encrypts saved keys using Android Keystore-backed storage that is excluded from Android backup, portable backups and exports. You can disable a provider or remove its stored key in Settings. To revoke a credential or address information held by a provider, use that provider&#39;s account controls or contact it directly. Accepted product information, source credit and saved valuations remain in your vault until you remove them.</p>
+    <h2>Third-party product images and external links</h2>
+    <p>Collectibles Vault can load product images directly from independent image hosts for identification, reference and personal collection management. The image host receives the requested HTTPS URL and your IP address. An image URL may contain identifying or access parameters. Image requests omit your lookup API key. ESBG Apps does not host, proxy or receive copies of these images through ordinary app use. The host manages its own request logs and retention.</p>
+    <p>Product image links can come from lookup providers including API TCG, and the device retrieves images directly from the independent host. Overlapping loads may share image bytes temporarily in memory. Remote previews are not retained in a reusable cache. The app can save an eligible image in private storage for offline viewing and eligible personal ZIP backups. You can choose to save an image or enable the setting that preselects saving when you confirm a new product. Automatic browsing loads and automatic save selection both start off. You can replace or remove saved images. App updates can restrict particular third-party images, including during restore, while keeping the associated collection records.</p>
+    <p>If you open an external link from the app, Android passes it to your selected browser or other handler. The destination and handler apply their own privacy practices. A TCGplayer search link sends the displayed product name in the search query when you choose to open it. The support email action opens your chosen mail app with the recipient filled in. Any information you choose to send is handled as support correspondence.</p>
+    <h2>Images you supply</h2>
+    <p>You can capture, select or import images to identify, categorize, tag and organize your collection. The app stores these images and any generated thumbnails locally. In ordinary use, ESBG Apps does not receive, automatically upload, centrally host or maintain copies of your images. They are not sent to lookup providers or external image analysis services. Adding an image does not transfer copyright or any ownership right to ESBG Apps.</p>
+    <p>Eligible image files can be included in ZIP backups you choose to create. When you choose a third-party document or cloud storage service, it handles those files under its own terms and privacy practices. If you voluntarily email an image to ESBG Apps, the support correspondence provisions below apply.</p>
+    <h2>Backups, exports and deletion</h2>
+    <p>Android&#39;s automatic backup and device transfer are configured to include only eligible display preferences. Inventory, saved photos and provider keys are excluded from those rules. You can create a separate portable ZIP backup or CSV export and choose its destination through Android. It can be a local folder or a document service you select. The files are unencrypted. Depending on the export, they can include collection and financial information, photos, saved images, product identifiers, credits, valuation sources and original or restored image links. Provider credentials, quota state and raw lookup responses are excluded.</p>
+    <p>Local records remain until you delete them, replace the vault through a restore, clear the app&#39;s data or uninstall the app. Earlier exports and backed-up copies remain at the destinations where you saved them. Delete those separately with the relevant storage service. Disabling a feature or clearing app data does not remove prior logs held by Google, a lookup provider or an image host.</p>
+    <h2>Support and privacy requests</h2>
+    <p>Support and privacy correspondence may include your email address, message contents and any information or attachments you choose to send. We retain correspondence only as reasonably necessary to respond to inquiries, maintain appropriate records, resolve disputes and comply with applicable legal obligations.</p>
+    <p>For support or privacy questions, email <a href="mailto:esbg.app@gmail.com">esbg.app@gmail.com</a>. Subject to applicable law, you can use that address to request access to, correction of or deletion of personal information we maintain. For information held by independent services, contact the relevant service. In the app, you can use manual entry, leave providers disabled, control image loading and saving, and choose whether and where to export your data.</p>
+    <h2>Children&#39;s privacy</h2>
+    <p>Collectibles Vault is intended for users aged 13 and older and is not directed toward children under 13. If you are a parent or guardian and believe we inadvertently received personal information from a child under 13, email <a href="mailto:esbg.app@gmail.com">esbg.app@gmail.com</a>. We will review the information and take appropriate steps, including deletion where appropriate.</p>
+    <h2>Legal document hosting</h2>
+    <p>These legal pages are hosted on GitHub Pages. When you visit a page, GitHub handles the website request and logs and stores your IP address for security. This website activity is separate from the processing described above for the app. The pages themselves use plain HTML and CSS. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></p>
+    <h2>Changes to this policy</h2>
+    <p>We may update this policy as app functionality, third-party services, privacy practices or legal requirements change. The revised policy will appear on this page with an updated effective date. We will provide additional notice or obtain consent where required by law.</p>
+    <nav aria-label="Legal documents">
+      <a href="terms-of-service.html">Terms of Service</a>
+    </nav>
+  </main>
+</body>
+</html>
